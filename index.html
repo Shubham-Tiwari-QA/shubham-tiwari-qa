@@ -1,226 +1,1592 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shubham Tiwari | QA Engineer</title>
-<meta name="description" content="Shubham Tiwari - QA Engineer skilled in Manual Testing, Playwright, API Testing, JIRA and Agile testing.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,Arial,sans-serif;background:#f7f9fc;color:#172033;line-height:1.6}
-a{text-decoration:none;color:inherit}
-nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e6eaf0}
-.nav{max-width:1100px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:800;font-size:20px}.links{display:flex;gap:22px;font-size:14px;color:#536074}
-.hero{background:linear-gradient(135deg,#111827,#263b63);color:white}
-.hero-inner{max-width:1100px;margin:auto;padding:90px 22px 80px;display:grid;grid-template-columns:1.5fr 1fr;gap:50px;align-items:center}
-.badge{display:inline-block;padding:7px 12px;border:1px solid #ffffff33;border-radius:999px;font-size:13px;margin-bottom:20px}
-h1{font-size:clamp(42px,6vw,68px);line-height:1.05;margin-bottom:16px}
-.hero h2{font-size:25px;font-weight:500;color:#cbd5e1;margin-bottom:18px}
-.hero p{max-width:680px;color:#d7deea;font-size:17px}
-.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{padding:12px 18px;border-radius:10px;background:white;color:#172033;font-weight:700}
-.btn.alt{background:transparent;color:white;border:1px solid #ffffff55}
-.card{background:white;border:1px solid #e5e9f0;border-radius:18px;padding:25px;box-shadow:0 12px 30px #0f172a12}
-.hero-card{background:#ffffff12;border-color:#ffffff20;color:white}
-.hero-card h3{margin-bottom:14px}
-.hero-card li{list-style:none;padding:8px 0;border-bottom:1px solid #ffffff18;color:#dbe3ef}
-section{max-width:1100px;margin:auto;padding:70px 22px}
-.section-title{font-size:32px;margin-bottom:10px}.section-sub{color:#667085;margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.skills{display:flex;flex-wrap:wrap;gap:10px}
-.skill{background:#eef2f7;padding:9px 13px;border-radius:999px;font-size:14px}
-.project h3{font-size:21px;margin-bottom:5px}.meta{font-size:13px;color:#64748b;margin-bottom:12px}
-.project p{color:#596579}
-.timeline{display:grid;gap:18px}
-.role{border-left:4px solid #263b63;padding:20px 22px;background:white;border-radius:0 14px 14px 0;border:1px solid #e5e9f0}
-.role h3{margin-bottom:3px}.date{color:#667085;font-size:14px;margin-bottom:10px}
-.role ul{padding-left:20px;color:#596579}
-.contact{text-align:center;background:#111827;color:white;max-width:none}
-.contact-inner{max-width:900px;margin:auto;padding:70px 22px}
-.contact p{color:#cbd5e1;margin:12px 0 24px}
-footer{text-align:center;padding:25px;color:#667085;font-size:13px}
-@media(max-width:760px){.hero-inner{grid-template-columns:1fr;padding-top:60px}.grid{grid-template-columns:1fr}.links{display:none}section{padding:52px 18px}h1{font-size:46px}}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-/* =========================
-   INSURANCE API PROJECT
-========================= */
+    <title>Shubham Tiwari | QA Engineer</title>
 
-.insurance-api-card {
-    border-top: 4px solid #7c3aed;
+    <meta name="description"
+        content="Shubham Tiwari - QA Engineer skilled in Manual Testing, Playwright, API Testing, SQL, JIRA and Agile Testing.">
+
+    <style>
+
+        /* =========================
+           GLOBAL
+        ========================= */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7ff;
+            color: #172033;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 18px 30px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            box-shadow:
+                0 3px 15px rgba(0, 0, 0, 0.08);
+
+            backdrop-filter: blur(10px);
+        }
+
+        .nav {
+            max-width: 1100px;
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        .links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .links a {
+            color: #475569;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .links a:hover {
+            color: #2563eb;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            background:
+                linear-gradient(
+                    135deg,
+                    #0f172a,
+                    #1e3a8a,
+                    #6d28d9
+                );
+
+            color: white;
+        }
+
+        .hero-inner {
+            max-width: 1100px;
+            margin: auto;
+
+            padding: 90px 25px;
+
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+
+            gap: 50px;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-block;
+
+            padding: 8px 15px;
+
+            border-radius: 30px;
+
+            background: rgba(255, 255, 255, 0.12);
+
+            border: 1px solid rgba(255, 255, 255, 0.2);
+
+            margin-bottom: 20px;
+
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: 60px;
+            line-height: 1.1;
+            margin-bottom: 15px;
+        }
+
+        .hero h2 {
+            color: #bfdbfe;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        .hero p {
+            color: #dbeafe;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+
+        /* =========================
+           BUTTONS
+        ========================= */
+
+        .buttons {
+            display: flex;
+            gap: 12px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+
+            padding: 12px 18px;
+
+            border-radius: 10px;
+
+            background: white;
+            color: #172033;
+
+            font-weight: bold;
+
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn.alt {
+            background: transparent;
+            color: white;
+
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .btn.alt:hover {
+            background: white;
+            color: #172033;
+        }
+
+
+        /* =========================
+           CARD
+        ========================= */
+
+        .card {
+            background: white;
+
+            padding: 25px;
+
+            border-radius: 18px;
+
+            box-shadow:
+                0 15px 40px rgba(0, 0, 0, 0.08);
+
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+
+            box-shadow:
+                0 20px 45px rgba(37, 99, 235, 0.12);
+        }
+
+
+        /* =========================
+           HERO CARD
+        ========================= */
+
+        .hero-card {
+            background: rgba(255, 255, 255, 0.1);
+
+            color: white;
+
+            border: 1px solid rgba(255, 255, 255, 0.2);
+
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .hero-card li {
+            list-style: none;
+
+            padding: 10px 0;
+
+            border-bottom:
+                1px solid rgba(255, 255, 255, 0.1);
+        }
+
+
+        /* =========================
+           SECTIONS
+        ========================= */
+
+        section {
+            max-width: 1100px;
+
+            margin: auto;
+
+            padding: 70px 25px;
+        }
+
+        .section-title {
+            font-size: 34px;
+
+            color: #2563eb;
+
+            margin-bottom: 10px;
+        }
+
+        .section-sub {
+            color: #64748b;
+
+            margin-bottom: 25px;
+        }
+
+
+        /* =========================
+           GRID
+        ========================= */
+
+        .grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 20px;
+        }
+
+
+        /* =========================
+           SKILLS
+        ========================= */
+
+        .skills {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+        }
+
+        .skill {
+            padding: 9px 14px;
+
+            border-radius: 30px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #dbeafe,
+                    #ede9fe
+                );
+
+            color: #3730a3;
+
+            font-weight: bold;
+
+            font-size: 14px;
+
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            transform: translateY(-3px);
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #bfdbfe,
+                    #ddd6fe
+                );
+        }
+
+
+        /* =========================
+           PROJECTS
+        ========================= */
+
+        .project {
+            border-top: 4px solid #2563eb;
+        }
+
+        .project:nth-child(2) {
+            border-top-color: #7c3aed;
+        }
+
+        .project:nth-child(3) {
+            border-top-color: #06b6d4;
+        }
+
+        .project:nth-child(4) {
+            border-top-color: #10b981;
+        }
+
+        .project:nth-child(5) { border-top-color: #f59e0b; }
+        .project:nth-child(6) { border-top-color: #ef4444; }
+
+        .project h3 {
+            margin-bottom: 8px;
+
+            color: #172033;
+        }
+
+        .project p {
+            color: #64748b;
+        }
+
+
+        /* =========================
+           EXPERIENCE
+        ========================= */
+
+        .role {
+            margin-bottom: 20px;
+
+            border-left:
+                5px solid #2563eb;
+        }
+
+        .role:nth-child(2) {
+            border-left-color: #7c3aed;
+        }
+
+        .role:nth-child(3) {
+            border-left-color: #06b6d4;
+        }
+
+        .role h3 {
+            color: #172033;
+        }
+
+        .date {
+            color: #2563eb;
+
+            margin:
+                5px 0 10px;
+
+            font-weight: bold;
+        }
+
+        .role ul {
+            padding-left: 20px;
+
+            color: #64748b;
+        }
+
+        .role li {
+            margin-bottom: 5px;
+        }
+
+
+        /* =========================
+           EDUCATION & CERTIFICATIONS
+        ========================= */
+
+        .certification-card {
+            position: relative;
+
+            overflow: hidden;
+
+            border-top:
+                4px solid #2563eb;
+
+            transition:
+                all 0.3s ease;
+        }
+
+        .certification-card:nth-child(2) {
+            border-top-color: #7c3aed;
+        }
+
+        .certification-card:nth-child(3) {
+            border-top-color: #06b6d4;
+        }
+
+        .certification-card:nth-child(4) {
+            border-top-color: #10b981;
+        }
+
+        .certification-card:nth-child(5) {
+            border-top-color: #f59e0b;
+        }
+
+        .certification-card:hover {
+            transform: translateY(-7px);
+
+            box-shadow:
+                0 20px 45px rgba(37, 99, 235, 0.15);
+        }
+
+        .cert-icon {
+            width: 52px;
+            height: 52px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 14px;
+
+            font-size: 25px;
+
+            margin-bottom: 15px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #dbeafe,
+                    #ede9fe
+                );
+        }
+
+        .certification-card h3 {
+            font-size: 19px;
+
+            color: #172033;
+
+            margin-bottom: 8px;
+
+            line-height: 1.4;
+        }
+
+        .certification-card p {
+            color: #64748b;
+
+            line-height: 1.6;
+        }
+
+        .cert-issuer {
+            font-weight: bold;
+
+            color: #2563eb !important;
+
+            margin-bottom: 4px;
+        }
+
+        .cert-date {
+            font-size: 14px;
+
+            margin-bottom: 12px;
+        }
+
+        .cert-skills {
+            display: inline-block;
+
+            margin-top: 8px;
+
+            padding: 8px 12px;
+
+            border-radius: 10px;
+
+            background: #f1f5f9;
+
+            color: #475569;
+
+            font-size: 13px;
+
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact {
+            max-width: none;
+
+            text-align: center;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #0f172a,
+                    #312e81
+                );
+        }
+
+        .contact-inner {
+            max-width: 900px;
+
+            margin: auto;
+        }
+
+        .contact h2 {
+            font-size: 34px;
+        }
+
+        .contact p {
+            color: #cbd5e1;
+
+            margin: 15px 0;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            text-align: center;
+
+            padding: 25px;
+
+            color: #64748b;
+
+            background: #f5f7ff;
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media(max-width: 760px) {
+
+            .hero-inner {
+                grid-template-columns: 1fr;
+
+                padding-top: 60px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .links {
+                display: none;
+            }
+
+            h1 {
+                font-size: 45px;
+            }
+
+            .hero h2 {
+                font-size: 23px;
+            }
+
+            section {
+                padding:
+                    55px 18px;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+        }
+
+    
+/* ===== PREMIUM QA PORTFOLIO UPGRADE ===== */
+:root{
+  --primary:#2563eb;--purple:#7c3aed;--cyan:#06b6d4;
+  --dark:#0b1220;--text:#172033;--muted:#64748b;
+  --surface:#fff;--bg:#f5f7ff;--line:#e5e7eb;
 }
-
-.project-tech {
-    font-size: 13px;
-    color: #7c3aed;
-    font-weight: bold;
-    margin: 5px 0 12px;
-}
-
-.project-points {
-    margin-top: 15px;
-    padding-left: 20px;
-    color: #64748b;
-    line-height: 1.8;
-}
-
-.project-points li {
-    margin-bottom: 3px;
-}
-
-.project-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 18px;
-}
-
-.project-tags span {
-    background: #eef2ff;
-    color: #4338ca;
-    padding: 6px 10px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.project-tags span:hover {
-    transform: translateY(-2px);
-    background: #ddd6fe;
+body{background:var(--bg);color:var(--text);overflow-x:hidden}
+body.dark{--bg:#080d18;--surface:#111827;--text:#f8fafc;--muted:#a7b1c2;--line:#243047}
+body.dark nav{background:rgba(8,13,24,.88);border-bottom:1px solid var(--line)}
+body.dark .card,body.dark .skill{background:var(--surface);color:var(--text)}
+body.dark .project h3,body.dark .role h3,body.dark .certification-card h3{color:#f8fafc}
+body.dark .project p,body.dark .role ul,body.dark .certification-card p{color:#a7b1c2}
+body.dark .section-sub{color:#a7b1c2}
+body.dark footer{background:#080d18}
+.theme-btn,.menu-btn{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;border-radius:10px;width:40px;height:40px;cursor:pointer;font-size:17px}
+.nav-tools{display:flex;gap:8px;align-items:center}
+.menu-btn{display:none}
+.hero{position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.22;pointer-events:none}
+.hero:before{width:330px;height:330px;background:#60a5fa;right:-100px;top:-120px}
+.hero:after{width:260px;height:260px;background:#c084fc;left:-130px;bottom:-150px}
+.hero-inner{position:relative;z-index:1}
+.hero h1{letter-spacing:-2px}
+.hero h1 span{background:linear-gradient(90deg,#fff,#bfdbfe);-webkit-background-clip:text;color:transparent}
+.hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.stat{min-width:110px;padding:12px 14px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.07);border-radius:13px}
+.stat strong{display:block;font-size:20px}.stat small{color:#cbd5e1}
+.card{border:1px solid transparent}
+.card:hover{border-color:#dbeafe}
+.recruiter-card{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center}
+.keyword-box{display:flex;flex-wrap:wrap;gap:8px}
+.keyword{padding:7px 11px;border-radius:9px;background:#eff6ff;color:#1d4ed8;font-size:12px;font-weight:800}
+body.dark .keyword{background:#172554;color:#bfdbfe}
+.project{height:100%}
+.project-meta{font-size:13px;color:#7c3aed;font-weight:800;margin:5px 0 12px}
+.project-list{padding-left:20px;color:var(--muted);margin-top:12px}
+.project-list li{margin:5px 0}
+.api-project{border-top-color:#ef4444!important}
+.api-badges{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
+.api-badges span{background:#fef2f2;color:#b91c1c;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:800}
+.api-flow{margin-top:15px;padding:14px;border-radius:12px;background:#0f172a;color:#e2e8f0;font:12px/1.8 Consolas,monospace}
+.api-flow b{color:#60a5fa}
+.details-btn{margin-top:15px;border:0;border-radius:9px;padding:9px 13px;background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;font-weight:800;cursor:pointer}
+.modal{position:fixed;inset:0;background:rgba(2,6,23,.72);display:none;align-items:center;justify-content:center;padding:20px;z-index:3000}
+.modal.show{display:flex}
+.modal-box{max-width:680px;width:100%;max-height:85vh;overflow:auto;background:var(--surface);color:var(--text);border-radius:20px;padding:28px;box-shadow:0 30px 80px #0005;position:relative}
+.close-modal{position:absolute;right:15px;top:12px;border:0;background:transparent;font-size:25px;color:var(--muted);cursor:pointer}
+.timeline{position:relative;padding-left:24px}
+.timeline:before{content:"";position:absolute;left:5px;top:5px;bottom:5px;width:2px;background:#dbeafe}
+.role{position:relative}
+.role:before{content:"";position:absolute;left:-12px;top:27px;width:12px;height:12px;border-radius:50%;background:#2563eb;box-shadow:0 0 0 5px var(--bg)}
+.availability{display:inline-flex;align-items:center;gap:8px;color:#dcfce7;background:#052e16;border:1px solid #166534;padding:7px 11px;border-radius:30px;font-size:12px;font-weight:800;margin-top:15px}
+.dot{width:8px;height:8px;background:#22c55e;border-radius:50%;box-shadow:0 0 0 4px #22c55e22}
+#topBtn{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border:0;border-radius:50%;background:#2563eb;color:#fff;display:none;z-index:1500;cursor:pointer;font-size:18px}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:760px){
+  .links{display:none}.menu-btn{display:block}.nav-tools{margin-left:auto}
+  .recruiter-card{grid-template-columns:1fr}.hero-stats{gap:8px}.stat{min-width:92px}
+  .hero h1{font-size:45px}
 }
 
 </style>
+
 </head>
+
+
 <body>
-<nav><div class="nav"><div class="logo">Shubham Tiwari</div><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
 
-<header class="hero">
-<div class="hero-inner">
-<div>
-<span class="badge">QA Engineer • Manual + Automation Testing</span>
-<h1>Shubham Tiwari</h1>
-<h2>Quality Assurance Engineer</h2>
-<p>QA Engineer skilled in manual and automation testing with Playwright, test planning, defect tracking, API validation and Agile/Scrum practices. Focused on building reliable, high-quality web and mobile products.</p>
-<div class="buttons">
-<a class="btn" href="resume.pdf" download>Download Resume</a>
-<a class="btn alt" href="https://www.linkedin.com/in/shubham-tiwari-a91605178/" target="_blank">LinkedIn</a>
-<a class="btn alt" href="https://github.com/Shubham-Tiwari-QA" target="_blank">GitHub</a>
-</div>
-</div>
-<div class="card hero-card">
-<h3>Core QA Profile</h3>
-<ul>
-<li>✓ Playwright E2E & UI Automation</li>
-<li>✓ Functional & Regression Testing</li>
-<li>✓ API Testing with Postman</li>
-<li>✓ JIRA & Redmine Defect Tracking</li>
-<li>✓ Agile / Scrum Testing</li>
-<li>✓ Test Cases, Plans & Reports</li>
-</ul>
-</div>
-</div>
-</header>
 
-<section id="about">
-<h2 class="section-title">About Me</h2>
-<p class="section-sub">Quality-focused testing with practical web, mobile, API and automation experience.</p>
-<div class="card">
-<p>Experienced QA professional with hands-on experience in manual testing and Playwright automation. Skilled in creating test cases, executing functional/regression/smoke/sanity testing, reporting defects, maintaining traceability, preparing test summary reports, and collaborating with development teams in Agile environments.</p>
-</div>
-</section>
+    <!-- =========================
+         NAVIGATION
+    ========================= -->
 
-<section id="skills">
-<h2 class="section-title">Technical Skills</h2>
-<p class="section-sub">Tools and practices used across QA workflows.</p>
-<div class="card"><div class="skills">
-<span class="skill">Playwright</span><span class="skill">Manual Testing</span><span class="skill">Functional Testing</span><span class="skill">Regression Testing</span><span class="skill">Smoke Testing</span><span class="skill">Sanity Testing</span><span class="skill">API Testing</span><span class="skill">Postman</span><span class="skill">JIRA</span><span class="skill">Redmine</span><span class="skill">Agile</span><span class="skill">Scrum</span><span class="skill">Test Case Design</span><span class="skill">Test Planning</span><span class="skill">Defect Reporting</span><span class="skill">HTML</span><span class="skill">CSS</span>
-</div></div>
-</section>
+    <nav>
 
-<section id="projects">
-<h2 class="section-title">Projects</h2>
-<p class="section-sub">Selected projects from professional QA experience.</p>
-<div class="grid">
-<div class="card project"><h3>ClassMonitor</h3><div class="meta">Web & Mobile Application • Ed-Tech</div><p>EdTech application for kids aged 0–8 with age-based learning packages, interactive activities and educational content. QA work included manual testing and Playwright automation.</p></div>
-<div class="card project"><h3>OctaveHI</h3><div class="meta">Web & Mobile Application • Real Estate</div><p>Real estate platform involving property transactions and admin-controlled portals for buyers and sellers. Testing included Agile sprint testing, test cases, defect tracking and documentation.</p></div>
-<div class="card project"><h3>Octave Built</h3><div class="meta">Web & Mobile Application • Real Estate</div><p>Real estate platform focused on property plotting, expense tracking and revenue monitoring.</p></div>
-<div class="card project"><h3>Magento E-commerce</h3><div class="meta">Web & Mobile Application • E-commerce</div><p>Testing across e-commerce functionality including product listings, search, shopping cart and related flows.</p></div>
-<div class="card project"><h3>HRMS</h3><div class="meta">Web Application • Human Resources</div><p>HR management solution for managing and maintaining employee data and related business processes.</p></div>
+        <div class="nav">
 
-            <div class="card project insurance-api-card">
-                <h3>Insurance API Testing</h3>
+            <div class="logo">
+                Shubham Tiwari
+            </div>
 
-                <div class="project-tech">
-                    API Testing • Postman • MySQL • XAMPP
-                </div>
+            <div class="links">
+
+                <a href="#about">
+                    About
+                </a>
+
+                <a href="#skills">
+                    Skills
+                </a>
+
+                <a href="#projects">
+                    Projects
+                </a>
+
+                <a href="#experience">
+                    Experience
+                </a>
+
+                <a href="#education">
+                    Certifications
+                </a>
+
+                <a href="#contact">
+                    Contact
+                </a>
+
+            </div>
+            <div class="nav-tools"></div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =========================
+         HERO
+    ========================= -->
+
+    <header class="hero">
+
+        <div class="hero-inner">
+
+            <div>
+
+                <span class="badge">
+                    QA Engineer • Manual + Automation
+                </span>
+
+                <h1><span>Shubham Tiwari</span></h1>
+
+                <h2>
+                    Quality Assurance Engineer
+                </h2>
 
                 <p>
-                    Insurance management API project tested using Postman with
-                    complete API validation and database verification.
-                    Covered user registration, login, policy creation,
-                    policy retrieval, claim creation and claim approval workflows.
+                    QA Engineer skilled in Manual Testing,
+                    Playwright Automation, API Testing,
+                    Test Planning, Defect Tracking and
+                    Agile/Scrum practices.
                 </p>
 
-                <ul class="project-points">
-                    <li>✓ REST API functional and negative testing</li>
-                    <li>✓ Request and response validation</li>
-                    <li>✓ Status code and JSON response validation</li>
-                    <li>✓ MySQL database validation using XAMPP</li>
-                    <li>✓ API data consistency verification</li>
-                    <li>✓ End-to-end insurance workflow testing</li>
+
+                <div class="buttons">
+
+                    <a
+                        class="btn"
+                        href="resume.pdf"
+                        download
+                    >
+                        Download Resume
+                    </a>
+
+
+                    <a
+                        class="btn alt"
+                        href="https://www.linkedin.com/in/shubham-tiwari-a91605178/"
+                        target="_blank"
+                    >
+                        LinkedIn
+                    </a>
+
+
+                    <a
+                        class="btn alt"
+                        href="https://github.com/Shubham-Tiwari-QA"
+                        target="_blank"
+                    >
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="card hero-card">
+
+                <h3>
+                    Core QA Profile
+                </h3>
+
+                <ul>
+
+                    <li>
+                        ✓ Playwright E2E Automation
+                    </li>
+
+                    <li>
+                        ✓ Functional Testing
+                    </li>
+
+                    <li>
+                        ✓ Regression Testing
+                    </li>
+
+                    <li>
+                        ✓ API Testing with Postman
+                    </li>
+
+                    <li>
+                        ✓ SQL / MySQL
+                    </li>
+
+                    <li>
+                        ✓ JIRA & Redmine
+                    </li>
+
+                    <li>
+                        ✓ Agile / Scrum
+                    </li>
+
                 </ul>
 
-                <div class="project-tags">
-                    <span>Postman</span>
-                    <span>REST API</span>
-                    <span>MySQL</span>
-                    <span>SQL</span>
-                    <span>XAMPP</span>
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         ABOUT
+    ========================= -->
+
+    <section id="about">
+
+        <h2 class="section-title">
+            About Me
+        </h2>
+
+        <p class="section-sub">
+            Quality-focused testing with practical
+            web, API and automation experience.
+        </p>
+
+
+        <div class="card">
+
+            <p>
+                Experienced QA professional with hands-on
+                experience in manual testing and Playwright
+                automation. Skilled in creating test cases,
+                functional testing, regression testing,
+                smoke testing, sanity testing, defect reporting
+                and Agile collaboration.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="reveal">
+        <h2 class="section-title">Recruiter Snapshot</h2>
+        <p class="section-sub">A quick view of the keywords and capabilities recruiters look for in a QA profile.</p>
+        <div class="card recruiter-card">
+            <div>
+                <h3 style="margin-bottom:10px;">QA Engineer • Manual Testing • Automation</h3>
+                <p style="color:var(--muted);">
+                    Strong focus on functional, regression, smoke and sanity testing,
+                    defect lifecycle, API validation, SQL/database verification,
+                    Agile/Scrum collaboration and Playwright-based E2E automation.
+                </p>
+            </div>
+            <div class="keyword-box">
+                <span class="keyword">Manual Testing</span><span class="keyword">Playwright</span>
+                <span class="keyword">JavaScript</span><span class="keyword">API Testing</span>
+                <span class="keyword">Postman</span><span class="keyword">SQL / MySQL</span>
+                <span class="keyword">JIRA</span><span class="keyword">Agile / Scrum</span>
+                <span class="keyword">Regression</span><span class="keyword">E2E Testing</span>
+                <span class="keyword">Defect Tracking</span><span class="keyword">GitHub</span>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- =========================
+         SKILLS
+    ========================= -->
+
+    <section id="skills">
+
+        <h2 class="section-title">
+            Technical Skills
+        </h2>
+
+        <p class="section-sub">
+            Tools and technologies used in QA.
+        </p>
+
+
+        <div class="card">
+
+            <div class="skills">
+
+                <span class="skill">
+                    Playwright
+                </span>
+
+                <span class="skill">
+                    JavaScript
+                </span>
+
+                <span class="skill">
+                    TypeScript
+                </span>
+
+                <span class="skill">
+                    Manual Testing
+                </span>
+
+                <span class="skill">
+                    Functional Testing
+                </span>
+
+                <span class="skill">
+                    Regression Testing
+                </span>
+
+                <span class="skill">
+                    Smoke Testing
+                </span>
+
+                <span class="skill">
+                    Sanity Testing
+                </span>
+
+                <span class="skill">
+                    API Testing
+                </span>
+
+                <span class="skill">
+                    Postman
+                </span>
+
+                <span class="skill">
+                    SQL
+                </span>
+
+                <span class="skill">
+                    MySQL
+                </span>
+
+                <span class="skill">
+                    JIRA
+                </span>
+
+                <span class="skill">
+                    Redmine
+                </span>
+
+                <span class="skill">
+                    Agile
+                </span>
+
+                <span class="skill">
+                    Scrum
+                </span>
+
+                <span class="skill">
+                    Git
+                </span>
+
+                <span class="skill">
+                    GitHub
+                </span>
+
+                <span class="skill">
+                    Jenkins
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         PROJECTS
+    ========================= -->
+
+    <section id="projects">
+
+        <h2 class="section-title">
+            Projects
+        </h2>
+
+        <p class="section-sub">
+            Selected QA projects.
+        </p>
+
+
+        <div class="grid">
+
+
+            <div class="card project">
+
+                <h3>
+                    ClassMonitor
+                </h3>
+
+                <p>
+                    EdTech application for kids aged 0–8.
+                    Manual testing and Playwright automation.
+                </p>
+
+            </div>
+
+
+            <div class="card project">
+
+                <h3>
+                    OctaveHI
+                </h3>
+
+                <p>
+                    Real estate platform involving property
+                    transactions and buyer/seller portals.
+                </p>
+
+            </div>
+
+
+            <div class="card project">
+
+                <h3>
+                    Octave Built
+                </h3>
+
+                <p>
+                    Real estate platform focused on property
+                    plotting, expense tracking and revenue.
+                </p>
+
+            </div>
+
+
+            <div class="card project">
+
+                <h3>
+                    Magento E-commerce
+                </h3>
+
+                <p>
+                    Testing of products, search, cart,
+                    checkout and e-commerce workflows.
+                </p>
+
+            </div>
+
+
+            <div class="card project">
+
+                <h3>
+                    HRMS
+                </h3>
+
+                <p>
+                    HR management application for employee
+                    data and business processes.
+                </p>
+
+            </div>
+
+        
+            <div class="card project api-project reveal">
+                <h3>Insurance API Testing & Data Validation</h3>
+                <div class="project-meta">API Testing • Postman • MySQL • XAMPP</div>
+                <p>
+                    Insurance management REST API project covering registration,
+                    authentication, policy management and claim workflows.
+                    API responses were validated against expected data and
+                    database records using SQL/MySQL.
+                </p>
+                <ul class="project-list">
+                    <li>✓ REST API functional & negative testing</li>
+                    <li>✓ Request, response, JSON & status-code validation</li>
+                    <li>✓ API-to-database data consistency verification</li>
+                    <li>✓ End-to-end policy and claim workflow validation</li>
+                </ul>
+                <div class="api-badges">
+                    <span>POST Register</span><span>POST Login</span><span>POST Create Policy</span>
+                    <span>GET Policies</span><span>POST Raise Claim</span><span>PUT Approve Claim</span>
                 </div>
+                <button class="details-btn" id="apiDetailsBtn">View API Testing Details</button>
             </div>
 
 </div>
-</section>
 
-<section id="automation">
-<h2 class="section-title">Playwright Automation</h2>
-<p class="section-sub">Examples of automation coverage.</p>
-<div class="grid">
-<div class="card"><h3>End-to-End Flow</h3><p>Automated form filling, navigation and submission using dynamic test data and stable locators.</p></div>
-<div class="card"><h3>E-commerce Automation</h3><p>Product selection, cart, checkout and payment flows with assertions.</p></div>
-<div class="card"><h3>API + UI Testing</h3><p>Validated APIs using Postman and integrated API checks with UI scenarios.</p></div>
-<div class="card"><h3>Validation Testing</h3><p>Automated form validations and negative test cases.</p></div>
-</div>
-</section>
+    </section>
 
-<section id="experience">
-<h2 class="section-title">Experience</h2>
-<div class="timeline">
-<div class="role"><h3>QA Engineer — Riseom Solutions Pvt. Ltd. (ClassMonitor)</h3><div class="date">Nov 2024 – Present</div><ul><li>Agile sprint testing, test case design and functional/regression/smoke testing.</li><li>Playwright E2E and UI automation.</li><li>Traceability matrix and test summary reports.</li><li>Defect tracking and collaboration with development teams.</li></ul></div>
-<div class="role"><h3>Manual Software Quality Analyst — Logimonk Technologies Pvt. Ltd.</h3><div class="date">Sep 2023 – May 2024</div><ul><li>Agile sprint test plans and participation in sprint ceremonies.</li><li>Maintained test plans, test cases, bug reports and test summary reports.</li><li>Testing on OctaveHI / real-estate projects.</li></ul></div>
-<div class="role"><h3>Manual Software Quality Analyst — Adret Infotech India Pvt. Ltd.</h3><div class="date">May 2022 – Sep 2023</div><ul><li>Tested Magento e-commerce functionality and related user flows.</li><li>Created and executed test cases covering functional aspects.</li></ul></div>
-</div>
-</section>
 
-<section>
-<h2 class="section-title">Education & Certifications</h2>
-<div class="grid">
-<div class="card"><h3>B.E.</h3><p>Gyan Ganga College of Technology, Jabalpur — 2018</p></div>
-<div class="card"><h3>Software Testing</h3><p>Great Learning and LearnTube software testing courses listed in resume.</p></div>
-</div>
-</section>
 
-<section id="contact" class="contact"><div class="contact-inner">
-<h2>Let's Connect</h2>
-<p>Open to QA, Manual Testing and Automation Testing opportunities.</p>
-<div class="buttons" style="justify-content:center">
-<a class="btn" href="mailto:Shubhamtiwari3457@gmail.com">Email Me</a>
-<a class="btn alt" href="https://www.linkedin.com/in/shubham-tiwari-a91605178/" target="_blank">LinkedIn</a>
-<a class="btn alt" href="https://github.com/Shubham-Tiwari-QA" target="_blank">GitHub</a>
+    <!-- =========================
+         PLAYWRIGHT AUTOMATION
+    ========================= -->
+
+    <section id="automation">
+
+        <h2 class="section-title">
+            Playwright Automation
+        </h2>
+
+        <p class="section-sub">
+            Automation testing capabilities and practical coverage.
+        </p>
+
+
+        <div class="grid">
+
+
+            <div class="card project">
+
+                <h3>
+                    E2E UI Automation
+                </h3>
+
+                <p>
+                    Automated end-to-end web application flows
+                    using Playwright with stable locators,
+                    assertions and reusable test methods.
+                </p>
+
+            </div>
+
+
+            <div class="card project">
+
+                <h3>
+                    API Automation
+                </h3>
+
+                <p>
+                    API validation using Playwright APIRequest
+                    and Postman with positive and negative scenarios.
+                </p>
+
+            </div>
+
+
+            <div class="card project">
+
+                <h3>
+                    API + UI Testing
+                </h3>
+
+                <p>
+                    Integrated API and UI validation for
+                    end-to-end business workflows.
+                </p>
+
+            </div>
+
+
+            <div class="card project">
+
+                <h3>
+                    Form Validation
+                </h3>
+
+                <p>
+                    Automated required-field validations,
+                    invalid data scenarios and negative test cases.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         EXPERIENCE
+    ========================= -->
+
+    <section id="experience">
+
+        <h2 class="section-title">
+            Experience
+        </h2>
+
+
+        <div class="role card">
+
+            <h3>
+                QA Engineer — Riseom Solutions Pvt. Ltd.
+            </h3>
+
+            <div class="date">
+                Nov 2024 – Present
+            </div>
+
+            <ul>
+
+                <li>
+                    Agile sprint testing and test case design.
+                </li>
+
+                <li>
+                    Functional, regression, smoke and sanity testing.
+                </li>
+
+                <li>
+                    Playwright E2E and UI automation.
+                </li>
+
+                <li>
+                    Traceability matrix and test summary reports.
+                </li>
+
+                <li>
+                    Defect tracking and developer collaboration.
+                </li>
+
+                <li>
+                    API testing using Postman.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="role card">
+
+            <h3>
+                Manual Software Quality Analyst —
+                Logimonk Technologies Pvt. Ltd.
+            </h3>
+
+            <div class="date">
+                Sep 2023 – May 2024
+            </div>
+
+            <ul>
+
+                <li>
+                    Agile sprint testing and test planning.
+                </li>
+
+                <li>
+                    Created test cases and bug reports.
+                </li>
+
+                <li>
+                    Testing on OctaveHI real-estate projects.
+                </li>
+
+                <li>
+                    Functional and regression testing.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="role card">
+
+            <h3>
+                Manual Software Quality Analyst —
+                Adret Infotech India Pvt. Ltd.
+            </h3>
+
+            <div class="date">
+                May 2022 – Sep 2023
+            </div>
+
+            <ul>
+
+                <li>
+                    Magento e-commerce testing.
+                </li>
+
+                <li>
+                    Functional test case creation and execution.
+                </li>
+
+                <li>
+                    Regression and validation testing.
+                </li>
+
+                <li>
+                    Defect reporting and verification.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         EDUCATION & CERTIFICATIONS
+    ========================= -->
+
+    <section id="education">
+
+        <h2 class="section-title">
+            Education & Certifications
+        </h2>
+
+        <p class="section-sub">
+            Academic background and professional certifications.
+        </p>
+
+
+        <div class="grid">
+
+
+            <!-- EDUCATION -->
+
+            <div class="card certification-card">
+
+                <div class="cert-icon">
+                    🎓
+                </div>
+
+                <h3>
+                    B.E.
+                </h3>
+
+                <p class="cert-issuer">
+                    Gyan Ganga College of Technology
+                </p>
+
+                <p>
+                    Jabalpur — 2018
+                </p>
+
+            </div>
+
+
+            <!-- CERTIFICATION 1 -->
+
+            <div class="card certification-card">
+
+                <div class="cert-icon">
+                    📘
+                </div>
+
+                <h3>
+                    Software Testing and Product Management
+                </h3>
+
+                <p class="cert-issuer">
+                    Coursera
+                </p>
+
+                <p class="cert-date">
+                    Issued Feb 2025
+                </p>
+
+                <div class="cert-skills">
+                    Case Management • Agile Project Management
+                </div>
+
+            </div>
+
+
+            <!-- CERTIFICATION 2 -->
+
+            <div class="card certification-card">
+
+                <div class="cert-icon">
+                    📊
+                </div>
+
+                <h3>
+                    Awarded for Demonstration Excellence
+                    in Data Driven Insights
+                </h3>
+
+                <p class="cert-issuer">
+                    skillUp IT Training Centre
+                </p>
+
+                <p class="cert-date">
+                    Issued Jan 2025
+                </p>
+
+                <div class="cert-skills">
+                    Problem-Solving Abilities • Problem Solving
+                </div>
+
+            </div>
+
+
+            <!-- CERTIFICATION 3 -->
+
+            <div class="card certification-card">
+
+                <div class="cert-icon">
+                    🏆
+                </div>
+
+                <h3>
+                    Certified Software Quality Analyst
+                    (CSQA)
+                </h3>
+
+                <p class="cert-issuer">
+                    TechSkills Training Centre
+                </p>
+
+                <p class="cert-date">
+                    Issued May 2025
+                </p>
+
+                <div class="cert-skills">
+                    Regression Testing • STLC
+                </div>
+
+            </div>
+
+
+            <!-- CERTIFICATION 4 -->
+
+            <div class="card certification-card">
+
+                <div class="cert-icon">
+                    🗄️
+                </div>
+
+                <h3>
+                    SQL Complete Introduction
+                    to SQL Programming
+                </h3>
+
+                <p class="cert-issuer">
+                    Udemy
+                </p>
+
+                <p class="cert-date">
+                    Issued Mar 2024
+                </p>
+
+                <div class="cert-skills">
+                    SQL
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CONTACT
+    ========================= -->
+
+    <section id="contact" class="contact">
+
+        <div class="contact-inner">
+
+            <h2>
+                Let's Connect
+            </h2>
+
+            <p>
+                Open to QA, Manual Testing and
+                Automation Testing opportunities.
+            </p>
+
+
+            <div class="buttons"
+                 style="justify-content:center;">
+
+
+                <a
+                    class="btn"
+                    href="mailto:Shubhamtiwari3457@gmail.com"
+                >
+                    Email Me
+                </a>
+
+
+                <a
+                    class="btn alt"
+                    href="https://www.linkedin.com/in/shubham-tiwari-a91605178/"
+                    target="_blank"
+                >
+                    LinkedIn
+                </a>
+
+
+                <a
+                    class="btn alt"
+                    href="https://github.com/Shubham-Tiwari-QA"
+                    target="_blank"
+                >
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        © 2026 Shubham Tiwari • QA Engineer
+
+    </footer>
+
+
+
+<div class="modal" id="apiModal">
+  <div class="modal-box">
+    <button class="close-modal" id="closeApi">×</button>
+    <h2 style="margin-bottom:8px;">Insurance API Testing</h2>
+    <p style="color:var(--muted);margin-bottom:18px;">Postman + XAMPP + MySQL validation workflow</p>
+    <div class="api-flow">
+      <div><b>POST</b> /register → create user → validate response → verify users table</div>
+      <div><b>POST</b> /login → validate authentication response</div>
+      <div><b>POST</b> /create-policy → validate policy ID/number → verify policies table</div>
+      <div><b>GET</b> /policies → compare API response with MySQL records</div>
+      <div><b>POST</b> /raise-claim → validate claim creation → verify claims table</div>
+      <div><b>PUT</b> /approve-claim → validate status change → verify DB status</div>
+      <div><b>POST</b> /New Request → validate request creation and stored data</div>
+    </div>
+    <h3 style="margin:20px 0 8px;">QA Coverage</h3>
+    <ul class="project-list">
+      <li>Positive and negative scenarios</li>
+      <li>Required-field and invalid-data validation</li>
+      <li>HTTP status code and JSON schema/content validation</li>
+      <li>Database record validation with SQL queries</li>
+      <li>End-to-end business workflow validation</li>
+    </ul>
+  </div>
 </div>
-</div></section>
-<footer>© 2026 Shubham Tiwari • QA Engineer</footer>
+<button id="topBtn" aria-label="Back to top">↑</button>
+
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+  const modal=document.getElementById("apiModal"), open=document.getElementById("apiDetailsBtn"), close=document.getElementById("closeApi");
+  if(open) open.onclick=()=>modal.classList.add("show");
+  if(close) close.onclick=()=>modal.classList.remove("show");
+  if(modal) modal.addEventListener("click",e=>{if(e.target===modal) modal.classList.remove("show")});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&modal) modal.classList.remove("show")});
+
+  const top=document.getElementById("topBtn");
+  window.addEventListener("scroll",()=>top.style.display=scrollY>450?"block":"none");
+  if(top) top.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+
+  const theme=document.createElement("button");
+  theme.className="theme-btn"; theme.textContent="🌙"; theme.title="Toggle theme";
+  document.querySelector(".nav-tools")?.appendChild(theme);
+  theme.onclick=()=>{document.body.classList.toggle("dark");theme.textContent=document.body.classList.contains("dark")?"☀️":"🌙"};
+
+  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");observer.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(x=>observer.observe(x));
+});
+</script>
 </body>
+
 </html>
