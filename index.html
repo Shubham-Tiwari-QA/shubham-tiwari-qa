@@ -36,6 +36,13 @@
         a {
             text-decoration: none;
         }
+        .phone-number {
+    font-size: 18px;
+    color: #bfdbfe;
+    margin-top: -5px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
 
 
         /* =========================
@@ -201,17 +208,17 @@
         ========================= */
 
         .card {
-            background: white;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
 
-            padding: 25px;
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.08);
 
-            border-radius: 18px;
+    transition: all 0.3s ease;
 
-            box-shadow:
-                0 15px 40px rgba(0, 0, 0, 0.08);
-
-            transition: all 0.3s ease;
-        }
+    height: fit-content;
+}
 
         .card:hover {
             transform: translateY(-5px);
@@ -280,14 +287,12 @@
            GRID
         ========================= */
 
-        .grid {
-            display: grid;
-
-            grid-template-columns:
-                repeat(2, 1fr);
-
-            gap: 20px;
-        }
+     .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
 
 
         /* =========================
@@ -929,7 +934,55 @@ body.dark .keyword{background:#172554;color:#bfdbfe}
   .recruiter-card{grid-template-columns:1fr}.hero-stats{gap:8px}.stat{min-width:92px}
   .hero h1{font-size:45px}
 }
+/* =========================================
+   FIX PROJECT CARD HEIGHT
+========================================= */
 
+#projects .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start !important;
+    grid-auto-rows: auto !important;
+}
+
+#projects .grid > .card {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none;
+    align-self: start !important;
+    justify-self: stretch;
+}
+
+/* ClassMonitor */
+#projects .classmonitor-project {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: start !important;
+}
+
+/* Other project cards */
+#projects .project {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: start !important;
+}
+
+
+/* Mobile */
+@media (max-width: 760px) {
+
+    #projects .grid {
+        grid-template-columns: 1fr;
+        align-items: start !important;
+    }
+
+    #projects .grid > .card {
+        width: 100%;
+        height: auto !important;
+    }
+
+}
 </style>
 
 </head>
@@ -981,7 +1034,7 @@ body.dark .keyword{background:#172554;color:#bfdbfe}
 
         </div>
 
-    </nav>
+    </nav> 
 
 
 
@@ -999,7 +1052,19 @@ body.dark .keyword{background:#172554;color:#bfdbfe}
                     QA Engineer • Manual + Automation
                 </span>
 
-                <h1><span>Shubham Tiwari</span></h1>
+                <h1>
+    <span>Shubham Tiwari</span>
+</h1>
+
+<p class="phone-number">
+    📞 +91 8319779122
+</p>
+<a
+    href="mailto:"
+    class="contact-info"
+>
+    ✉️ Shubhamtiwari3457@gmail.com
+</a>
 
                 <h2>
                     Quality Assurance Engineer
@@ -1269,9 +1334,7 @@ body.dark .keyword{background:#172554;color:#bfdbfe}
 
             <div class="card project classmonitor-project">
 
-    <h3>
-        ClassMonitor
-    </h3>
+   <h3>ClassMonitor</h3>
 
     <div class="project-tech">
         EdTech • Manual Testing • API • E2E Testing
@@ -1279,105 +1342,37 @@ body.dark .keyword{background:#172554;color:#bfdbfe}
 
     <p>
         End-to-end QA testing of User, Admin and Teacher
-        portals covering complete purchase-to-session workflow.
+        portals covering purchase, payment, package, batch,
+        session, teacher assignment and attendance workflows.
     </p>
 
     <h4 class="project-heading">
-        Admin Portal
+        Key QA Coverage
     </h4>
 
     <ul class="project-points">
-
-        <li>Payment & Subscription</li>
-        <li>Order verification</li>
-        <li>Package & Batch management</li>
-        <li>Student enrollment</li>
-        <li>Session scheduling</li>
-        <li>Teacher assignment</li>
-        <li>User management</li>
-
+        <li>Admin, User & Teacher portal testing</li>
+        <li>Order & payment verification</li>
+        <li>Package & batch management</li>
+        <li>Session scheduling & teacher assignment</li>
+        <li>Attendance & session completion</li>
+        <li>API & database validation</li>
+        <li>Admin → User → Teacher data synchronization</li>
+        <li>Complete end-to-end business flow testing</li>
     </ul>
-
-
-    <h4 class="project-heading">
-        User Portal
-    </h4>
-
-    <ul class="project-points">
-
-        <li>Purchased packages & batches</li>
-        <li>Upcoming session details</li>
-        <li>Class joining</li>
-        <li>Session notifications</li>
-        <li>Attendance & session information</li>
-
-    </ul>
-
-
-    <h4 class="project-heading">
-        Teacher Portal
-    </h4>
-
-    <ul class="project-points">
-
-        <li>Assigned batches & sessions</li>
-        <li>Session date/shift management</li>
-        <li>Teacher attendance</li>
-        <li>Student attendance</li>
-        <li>Upcoming & pending sessions</li>
-        <li>Session start/end status</li>
-
-    </ul>
-
-
-    <h4 class="project-heading">
-        End-to-End Flow
-    </h4>
 
     <div class="flow-box">
-        User Purchase →
-        Admin Order →
-        Payment Verification →
-        Package →
-        Batch →
-        Student Enrollment →
-        Session →
-        Teacher Assignment →
-        Notification →
-        Class Join →
-        Attendance →
-        Completion
+        Purchase → Payment → Package → Batch → Session
+        → Teacher → Class → Attendance → Completion
     </div>
 
-
-    <h4 class="project-heading">
-        QA Testing Coverage
-    </h4>
-
-    <ul class="project-points">
-
-        <li>Frontend UI, forms & validations</li>
-        <li>Backend API validation</li>
-        <li>Database data verification</li>
-        <li>Order & payment validation</li>
-        <li>Package & batch validation</li>
-        <li>Session scheduling validation</li>
-        <li>Teacher assignment validation</li>
-        <li>Admin → User → Teacher data synchronization</li>
-        <li>Complete E2E business-flow testing</li>
-
-    </ul>
-
-
     <div class="project-tags">
-
-        <span> Manual Testing, </span>
-        <span>API Testing ,</span>
-        <span>Postman ,</span>
-        <span>Playwright,</span>
-        <span>Regression,</span>
-        <span>E2E Testing,</span>
-
+        <span>Manual Testing</span>
+        <span>API Testing</span>
+        <span>Postman</span>
+        <span>Playwright</span>
+        <span>SQL</span>
+        <span>E2E Testing</span>
     </div>
 
 </div>
@@ -1914,6 +1909,13 @@ body.dark .keyword{background:#172554;color:#bfdbfe}
                 >
                     GitHub
                 </a>
+               <a
+    class="btn alt"
+    href="https://wa.me/8319779122"
+    target="_blank"
+>
+    💬 WhatsApp
+</a>
 
             </div>
 
