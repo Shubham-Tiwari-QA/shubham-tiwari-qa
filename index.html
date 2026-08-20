@@ -334,10 +334,266 @@
                 );
         }
 
-
-        /* =========================
            PROJECTS
-        ========================= */
+
+           /* =========================
+   CLASSMONITOR PROJECT
+========================= */
+
+.classmonitor-project {
+    border-top: 4px solid #2563eb;
+}
+
+.project-heading {
+    margin-top: 22px;
+    margin-bottom: 8px;
+    color: #172033;
+    font-size: 16px;
+}
+
+.classmonitor-project .project-points {
+    margin-top: 5px;
+    padding-left: 20px;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.classmonitor-project .project-points li {
+    margin-bottom: 4px;
+}
+
+.classmonitor-project .flow-box {
+    margin-top: 10px;
+    padding: 14px;
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    border-radius: 10px;
+    color: #334155;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   CLASSMONITOR MODAL
+========================= */
+
+.classmonitor-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    background: rgba(15, 23, 42, 0.75);
+
+    padding: 30px 15px;
+
+    overflow-y: auto;
+}
+
+.classmonitor-modal.active {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.classmonitor-modal-content {
+    width: 100%;
+    max-width: 900px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    margin: 30px auto;
+
+    position: relative;
+
+    box-shadow: 0 25px 70px rgba(0,0,0,0.25);
+
+    animation: modalOpen 0.25s ease;
+}
+
+@keyframes modalOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.classmonitor-close {
+    position: absolute;
+
+    right: 20px;
+    top: 15px;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #f1f5f9;
+
+    color: #172033;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+.classmonitor-close:hover {
+    background: #e2e8f0;
+}
+
+.classmonitor-modal h2 {
+    color: #2563eb;
+
+    margin-bottom: 8px;
+
+    padding-right: 40px;
+}
+
+.modal-subtitle {
+    color: #64748b;
+
+    margin-bottom: 25px;
+}
+
+.flow-box {
+    margin: 25px 0;
+
+    padding: 18px;
+
+    background: #f8fafc;
+
+    border-left: 4px solid #2563eb;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    color: #334155;
+}
+
+.modal-section {
+    margin-top: 25px;
+}
+
+.modal-section h3 {
+    color: #172033;
+
+    margin-bottom: 10px;
+}
+
+.modal-section ul {
+    padding-left: 22px;
+
+    color: #64748b;
+}
+
+.modal-section li {
+    margin-bottom: 7px;
+}
+
+.testing-box {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+
+    margin-top: 15px;
+}
+
+.testing-item {
+    padding: 18px;
+
+    border-radius: 14px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+}
+
+.testing-item h4 {
+    color: #2563eb;
+
+    margin-bottom: 8px;
+}
+
+.testing-item p {
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+@media(max-width:760px) {
+
+    .classmonitor-modal-content {
+        padding: 25px 18px;
+    }
+
+    .testing-box {
+        grid-template-columns: 1fr;
+    }
+
+    .flow-box {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+}
+   HRMS PROJECT
+
+
+.hrms-project {
+    border-top: 4px solid #10b981;
+}
+
+.hrms-project .project-tech {
+    font-size: 13px;
+    color: #059669;
+    font-weight: bold;
+    margin: 5px 0 12px;
+}
+
+.hrms-project .project-points {
+    margin-top: 15px;
+    padding-left: 20px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.hrms-project .project-points li {
+    margin-bottom: 3px;
+}
+
+.hrms-project .project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.hrms-project .project-tags span {
+    background: #ecfdf5;
+    color: #047857;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
 
         .project {
             border-top: 4px solid #2563eb;
@@ -958,10 +1214,6 @@ body.dark .keyword{background:#172554;color:#bfdbfe}
                 </span>
 
                 <span class="skill">
-                    MySQL
-                </span>
-
-                <span class="skill">
                     JIRA
                 </span>
 
@@ -1015,18 +1267,120 @@ body.dark .keyword{background:#172554;color:#bfdbfe}
         <div class="grid">
 
 
-            <div class="card project">
+            <div class="card project classmonitor-project">
 
-                <h3>
-                    ClassMonitor
-                </h3>
+    <h3>
+        ClassMonitor
+    </h3>
 
-                <p>
-                    EdTech application for kids aged 0–8.
-                    Manual testing and Playwright automation.
-                </p>
+    <div class="project-tech">
+        EdTech • Manual Testing • API • E2E Testing
+    </div>
 
-            </div>
+    <p>
+        End-to-end QA testing of User, Admin and Teacher
+        portals covering complete purchase-to-session workflow.
+    </p>
+
+    <h4 class="project-heading">
+        Admin Portal
+    </h4>
+
+    <ul class="project-points">
+
+        <li>Payment & Subscription</li>
+        <li>Order verification</li>
+        <li>Package & Batch management</li>
+        <li>Student enrollment</li>
+        <li>Session scheduling</li>
+        <li>Teacher assignment</li>
+        <li>User management</li>
+
+    </ul>
+
+
+    <h4 class="project-heading">
+        User Portal
+    </h4>
+
+    <ul class="project-points">
+
+        <li>Purchased packages & batches</li>
+        <li>Upcoming session details</li>
+        <li>Class joining</li>
+        <li>Session notifications</li>
+        <li>Attendance & session information</li>
+
+    </ul>
+
+
+    <h4 class="project-heading">
+        Teacher Portal
+    </h4>
+
+    <ul class="project-points">
+
+        <li>Assigned batches & sessions</li>
+        <li>Session date/shift management</li>
+        <li>Teacher attendance</li>
+        <li>Student attendance</li>
+        <li>Upcoming & pending sessions</li>
+        <li>Session start/end status</li>
+
+    </ul>
+
+
+    <h4 class="project-heading">
+        End-to-End Flow
+    </h4>
+
+    <div class="flow-box">
+        User Purchase →
+        Admin Order →
+        Payment Verification →
+        Package →
+        Batch →
+        Student Enrollment →
+        Session →
+        Teacher Assignment →
+        Notification →
+        Class Join →
+        Attendance →
+        Completion
+    </div>
+
+
+    <h4 class="project-heading">
+        QA Testing Coverage
+    </h4>
+
+    <ul class="project-points">
+
+        <li>Frontend UI, forms & validations</li>
+        <li>Backend API validation</li>
+        <li>Database data verification</li>
+        <li>Order & payment validation</li>
+        <li>Package & batch validation</li>
+        <li>Session scheduling validation</li>
+        <li>Teacher assignment validation</li>
+        <li>Admin → User → Teacher data synchronization</li>
+        <li>Complete E2E business-flow testing</li>
+
+    </ul>
+
+
+    <div class="project-tags">
+
+        <span> Manual Testing, </span>
+        <span>API Testing ,</span>
+        <span>Postman ,</span>
+        <span>Playwright,</span>
+        <span>Regression,</span>
+        <span>E2E Testing,</span>
+
+    </div>
+
+</div>
 
 
             <div class="card project">
@@ -1071,18 +1425,59 @@ body.dark .keyword{background:#172554;color:#bfdbfe}
             </div>
 
 
-            <div class="card project">
+            <div class="card project hrms-project">
 
-                <h3>
-                    HRMS
-                </h3>
+    <h3>
+        HRMS — Human Resource Management System
+    </h3>
 
-                <p>
-                    HR management application for employee
-                    data and business processes.
-                </p>
+    <div class="project-tech">
+        Manual Testing • API Testing • SQL • Postman • JIRA
+    </div>
 
-            </div>
+    <p>
+        HRMS QA case study covering employee management,
+        attendance, leave management, payroll and
+        role-based access workflows.
+    </p>
+
+    <ul class="project-points">
+
+        <li>✓ Employee registration and profile validation</li>
+
+        <li>✓ Attendance and leave management testing</li>
+
+        <li>✓ Role-based access and permission testing</li>
+
+        <li>✓ Payroll and salary calculation validation</li>
+
+        <li>✓ Functional and regression testing</li>
+
+        <li>✓ Positive and negative test scenarios</li>
+
+        <li>✓ API request and response validation</li>
+
+        <li>✓ SQL database data validation</li>
+
+        <li>✓ Defect reporting and retesting</li>
+
+        <li>✓ End-to-end HR workflow validation</li>
+
+    </ul>
+
+    <div class="project-tags">
+
+        <span>Manual Testing</span>
+        <span>API Testing</span>
+        <span>Postman</span>
+        <span>SQL</span>
+        <span>MySQL</span>
+        <span>JIRA</span>
+        <span>Regression</span>
+
+    </div>
+
+</div>
 
         
             <div class="card project api-project reveal">
